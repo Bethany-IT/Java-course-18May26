@@ -6,16 +6,13 @@ import java.util.Scanner;
 
 public class App {
     public static void main(String[] args) throws Exception {
-        byte temprature = 22;
-        boolean isWarm = temprature > 20 && temprature < 30;
-        System.out.println(isWarm);
-
-        boolean hasHighIncome = true;
-        boolean hasGoodCredit = false;
-        boolean hasCriminalRecord = false;
-
-        boolean isEligible = (hasHighIncome || hasGoodCredit) && !hasCriminalRecord;
-        System.out.println(isEligible);
-
+        byte temprature = 5;
+        if (temprature >= 30) {
+            System.out.println("It is a hot day");
+        } else if (temprature > 20) {
+            System.out.println("It is a nice day");
+        } else {
+            System.out.println("It is a cold day");
+        }
     }
 }
