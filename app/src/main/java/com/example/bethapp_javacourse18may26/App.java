@@ -6,10 +6,12 @@ import java.util.Scanner;
 
 public class App {
     public static void main(String[] args) throws Exception {
-        Scanner scanner = new Scanner(System.in);
-        System.out.println("What is Name");
-        String name = scanner.nextLine();
-        System.out.println("Your name is: " + name);
+        int x = 2;
+        int y = 1;
+
+        System.out.println(x == y);
+        System.out.println(x < y);
+        System.out.println(x != y);
 
     }
 }
