@@ -1,19 +1,23 @@
 package com.example.bethapp_javacourse18may26;
+import android.graphics.Point;
+
+import java.awt.*;
 
 public class App {
     public static void main(String[] args) throws Exception {
 
-// primitive types & Reference types
-        byte age = 10;
-        short score = 345;
-        int price = 634_625;
-        long viewsCount = 123_456_789_054_435L;
 
-        float gpa = 3.4F;
-        double number = 634526.8776;
+// primitive types vs reference types
+        int x = 10;
+        int y = x;
+        x = 15;
+        System.out.println(y);
 
-        boolean isEligible = true;
-        char gender = 'M';
+        Point point1 = new Point(1, 2);
+        Point point2 = point1;
+        point1.x = 5;
+        point1.y = 6;
+        System.out.println(point2);
     }
 }
 // PascalCasing: SendEmailTo: Classes, Interfaces ...
