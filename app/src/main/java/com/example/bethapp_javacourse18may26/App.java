@@ -6,13 +6,10 @@ import java.util.Arrays;
 
 public class App {
     public static void main(String[] args) throws Exception {
-        int[][] numbers = {
-                { 3, 4, 7 },
-                { 9, 0, -3 }
-        };
-        System.out.println(numbers[1][2]);
-        System.out.println(numbers.length);
-        System.out.println(Arrays.deepToString(numbers));
+        final float PI = 3.14F;
+// API_URL
+// EMAIL_HOST
+        System.out.println(PI);
 
     }
 }
