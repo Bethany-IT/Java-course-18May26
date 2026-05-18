@@ -5,19 +5,16 @@ import java.awt.*;
 
 public class App {
     public static void main(String[] args) throws Exception {
+        String firstName = "Reza";
+        String lastName = "Aminian";
 
-
-// primitive types vs reference types
-        int x = 10;
-        int y = x;
-        x = 15;
-        System.out.println(y);
-
-        Point point1 = new Point(1, 2);
-        Point point2 = point1;
-        point1.x = 5;
-        point1.y = 6;
-        System.out.println(point2);
+        String fullName = firstName + " " + lastName;
+        System.out.println(fullName.toUpperCase());
+        System.out.println(fullName.charAt(5));
+        System.out.println(fullName.length());
+        System.out.println(fullName.startsWith("bet"));
+        System.out.println(fullName.indexOf("A"));
+        System.out.println(fullName);
     }
 }
 // PascalCasing: SendEmailTo: Classes, Interfaces ...
