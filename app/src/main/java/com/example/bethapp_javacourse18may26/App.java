@@ -2,21 +2,16 @@ package com.example.bethapp_javacourse18may26;
 import android.graphics.Point;
 
 import java.awt.*;
+import java.util.Arrays;
 
 public class App {
     public static void main(String[] args) throws Exception {
-        String firstName = "Reza";
-        String lastName = "Aminian";
+            int[] numbers = { 2, 5, 6 };
+            System.out.println(numbers.length);
+            System.out.println(numbers[1]);
+            System.out.println(Arrays.toString(numbers));
 
-        String fullName = firstName + " " + lastName;
-        System.out.println(fullName.toUpperCase());
-        System.out.println(fullName.charAt(5));
-        System.out.println(fullName.length());
-        System.out.println(fullName.startsWith("bet"));
-        System.out.println(fullName.indexOf("A"));
-        System.out.println(fullName);
-
-    }
+        }
 }
 // PascalCasing: SendEmailTo: Classes, Interfaces ...
 // camelCasing: sendEmailTo: variables, functions
