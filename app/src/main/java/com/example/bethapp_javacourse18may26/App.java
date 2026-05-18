@@ -6,21 +6,15 @@ import java.util.Scanner;
 
 public class App {
     public static void main(String[] args) throws Exception {
-        Scanner scanner = new Scanner(System.in);
+        int income = 100000;
+        boolean isHighIncome;
 
-        System.out.print("Enter a number: ");
-        int number = scanner.nextInt();
-
-        if (number % 5 == 0 && number % 3 == 0) {
-            System.out.println("FIZZ BUZZ");
-        } else if (number % 5 == 0) {
-            System.out.println("FIZZ");
-        } else if (number % 3 == 0) {
-            System.out.println("BUZZ");
+        if (income > 10000) {
+            isHighIncome = true;
         } else {
-            System.out.println("No FIZZ No BUZZ");
+            isHighIncome = false;
         }
 
-        scanner.close();
+        System.out.println(isHighIncome);
     }
 }
