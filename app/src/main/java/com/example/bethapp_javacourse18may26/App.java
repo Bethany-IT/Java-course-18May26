@@ -1,5 +1,6 @@
 package com.example.bethapp_javacourse18may26;
-
+import static java.lang.Math.*;
+// Now you can just use sqrt(25.0) instead of Math.sqrt(25.0)
 
 public class App {
     public static void main(String[] args) throws Exception {
