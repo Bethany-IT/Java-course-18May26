@@ -4,9 +4,16 @@ import java.util.Scanner;
 
 public class App {
     public static void main(String[] args) throws Exception {
-        String[] fruits = { "Orange", "Apple", "Kiwi" };
-        for (String fruit : fruits) {
-            System.out.println(fruit);
+        String fullName= getFullName("John", "Doe"); //fullName is a String because of getFullName return a String.
         }
+
+        public static String getFullName(String firstName, String lastName){
+        // some code
+            return firstName + " " + lastName;
+        }
+
+
+
+
+
     }
-}
