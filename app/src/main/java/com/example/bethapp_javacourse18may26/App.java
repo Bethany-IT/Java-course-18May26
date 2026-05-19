@@ -6,10 +6,9 @@ import java.util.Scanner;
 
 public class App {
     public static void main(String[] args) throws Exception {
-        int income = 100000;
-
-        boolean isHighIncome = income > 10000;
-
-        System.out.println(isHighIncome);
+        int income=10000;
+        System.out.println((income >10000) ? "First Class" : "Economy Class");
+//        String className = income > 10000 ? "First Class" : "Economy Class";
+//        System.out.println(className);
     }
 }
