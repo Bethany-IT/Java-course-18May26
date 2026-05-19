@@ -6,21 +6,8 @@ import java.util.Scanner;
 
 public class App {
     public static void main(String[] args) throws Exception {
-
-        String role = "developer";
-        switch (role) {
-            case "admin":
-                System.out.println("You are an admin");
-                break;
-            case "moderator":
-                System.out.println("You are a moderator");
-                break;
-            case "programmer":
-            case "developer":
-                System.out.println("You are a software engineer");
-                break;
-            default:
-                System.out.println("You are a guest");
+        for (int i = 0; i < 5; i += 2) {
+            System.out.println("Hello World: " + i);
         }
 // DRY
     }
