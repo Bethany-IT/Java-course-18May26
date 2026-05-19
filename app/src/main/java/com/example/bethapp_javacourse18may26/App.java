@@ -6,9 +6,22 @@ import java.util.Scanner;
 
 public class App {
     public static void main(String[] args) throws Exception {
-        int income=10000;
-        System.out.println((income >10000) ? "First Class" : "Economy Class");
-//        String className = income > 10000 ? "First Class" : "Economy Class";
-//        System.out.println(className);
+
+        String role = "developer";
+        switch (role) {
+            case "admin":
+                System.out.println("You are an admin");
+                break;
+            case "moderator":
+                System.out.println("You are a moderator");
+                break;
+            case "programmer":
+            case "developer":
+                System.out.println("You are a software engineer");
+                break;
+            default:
+                System.out.println("You are a guest");
+        }
+// DRY
     }
-}
+    }
