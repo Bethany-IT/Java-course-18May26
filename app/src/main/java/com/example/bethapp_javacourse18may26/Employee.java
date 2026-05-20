@@ -11,6 +11,12 @@ public class Employee {
         setHourlyRate(hourlyRate);
     }
 
+    public Employee(
+            int baseSalary) {
+// setBaseSalary(baseSalary);
+        this(baseSalary, 0);
+    }
+
     public int calculateWage(int extraHours) {
         return baseSalary + (hourlyRate * extraHours);
     }
