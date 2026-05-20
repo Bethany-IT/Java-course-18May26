@@ -3,12 +3,14 @@ package com.example.bethapp_javacourse18may26;
 public class Employee {
     private int baseSalary;
     private int hourlyRate;
+    private static int numberOfEmployees;
 
     public Employee(
             int baseSalary,
             int hourlyRate) {
         setBaseSalary(baseSalary);
         setHourlyRate(hourlyRate);
+        numberOfEmployees++;
     }
 
     public Employee(
@@ -29,7 +31,6 @@ public class Employee {
     public int getBaseSalary() {
         return baseSalary;
     }
-
     public int getHourlyRate() {
         return hourlyRate;
     }
@@ -41,9 +42,13 @@ public class Employee {
     }
 
     public void setHourlyRate(int hourlyRate) {
-        if (hourlyRate <= 0)
+        if (hourlyRate < 0)
             throw new IllegalArgumentException("Hourly rate cannot be 0 or less");
         this.hourlyRate = hourlyRate;
+    }
+
+    public static int getNumberOfEmplyees() {
+        return numberOfEmployees;
     }
 
 }

@@ -3,8 +3,10 @@ package com.example.bethapp_javacourse18may26;
 public class App {
     public static void main(String[] args) throws Exception {
         Employee employee = new Employee(6000, 20);
-        int salary = employee.calculateWage();
-        System.out.println(salary);
+        Employee employee2 = new Employee(1000);
+
+        System.out.println(Employee.getNumberOfEmplyees());
+
     }
 
 }
