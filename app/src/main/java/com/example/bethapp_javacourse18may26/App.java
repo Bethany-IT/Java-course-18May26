@@ -1,23 +1,16 @@
 package com.example.bethapp_javacourse18may26;
+import java.util.Scanner;
 
 
 public class App {
     public static void main(String[] args) throws Exception {
-// Interfaces defines capabilities
-// "is a" relationship
-// since 26 implements TaxCalculator intrface, 26 is a TaxCalculator
-// same goes for 27
-        TaxCalculator26 calculator26 = new TaxCalculator26(100);
-        TaxCalculator calculator262 = new TaxCalculator26(100);
-        TaxCalculator27 calculator27 = new TaxCalculator27(100);
+        Point point1 = new Point(1, 2);
+        Point point2 = new Point(1, 2);
 
-        TaxReport report = new TaxReport(calculator26);
-        report.printTax();
-
-        TaxReport report2 = new TaxReport(calculator27);
-        report2.printTax();
+        System.out.println(point1.equals(point2));
+        System.out.println(point1);
+        System.out.println(point2);
 
     }
 
 }
-// Inheritance is an "is a" relationship
