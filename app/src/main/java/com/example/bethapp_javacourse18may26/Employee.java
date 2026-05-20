@@ -15,6 +15,11 @@ public class Employee {
         return baseSalary + (hourlyRate * extraHours);
     }
 
+    public int calculateWage() {
+// return baseSalary;
+        return calculateWage(0);
+    }
+
     public int getBaseSalary() {
         return baseSalary;
     }
