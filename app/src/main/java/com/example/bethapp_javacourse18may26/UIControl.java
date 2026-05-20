@@ -1,6 +1,6 @@
 package com.example.bethapp_javacourse18may26;
 
-public class UIControl {
+public abstract class UIControl {
     private boolean isEnabled = true;
 
     public void enable(){
@@ -14,7 +14,7 @@ public class UIControl {
     public boolean isEnabled() {
         return isEnabled;
     }
-    public void render(){
+    public abstract void render(){
         System.out.println("Render UI Control");
     }
 }
