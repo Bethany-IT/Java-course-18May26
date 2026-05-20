@@ -5,30 +5,25 @@ public class Employee {
     private int hourlyRate;
     private static int numberOfEmployees;
 
-    public Employee(
-            int baseSalary,
-            int hourlyRate) {
+    public Employee(int baseSalary, int hourlyRate) {
         setBaseSalary(baseSalary);
         setHourlyRate(hourlyRate);
         numberOfEmployees++;
     }
 
-    public Employee(
-            int baseSalary) {
-// setBaseSalary(baseSalary);
-        this(baseSalary, 0);
+    public Employee(int baseSalary) { // setBaseSalary(baseSalary);
+        this(baseSalary, 0); //改去呼叫上面那个 constructor
     }
 
     public int calculateWage(int extraHours) {
         return baseSalary + (hourlyRate * extraHours);
     }
 
-    public int calculateWage() {
-// return baseSalary;
+    public int calculateWage() {// return baseSalary;
         return calculateWage(0);
     }
 
-    public int getBaseSalary() {
+    public int getBaseSalary() { //读取资料。
         return baseSalary;
     }
     public int getHourlyRate() {
@@ -47,7 +42,7 @@ public class Employee {
         this.hourlyRate = hourlyRate;
     }
 
-    public static int getNumberOfEmplyees() {
+    public static int getNumberOfEmplyees() { //chk How many employees
         return numberOfEmployees;
     }
 

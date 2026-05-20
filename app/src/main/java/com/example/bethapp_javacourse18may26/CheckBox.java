@@ -15,4 +15,8 @@ public class CheckBox extends UIControl {
             return isChecked;
         }
 
+    public void render(){
+        System.out.println("Render check box");
+    }
+
 }
