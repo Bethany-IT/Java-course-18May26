@@ -17,4 +17,8 @@ public class Movie {
         return numberOfLikes;
     }
 
+    @Override
+    public String toString() {
+        return title + ": " + numberOfLikes;
+    }
 }

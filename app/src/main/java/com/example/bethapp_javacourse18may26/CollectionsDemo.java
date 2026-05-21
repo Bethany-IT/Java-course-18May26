@@ -5,6 +5,7 @@ import java.util.Arrays;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
+import java.util.stream.Collectors;
 import java.util.stream.Stream;
 
 public class CollectionsDemo {
@@ -14,10 +15,15 @@ public class CollectionsDemo {
         List<Movie> movies = List.of(
                 new Movie("a", 10),
                 new Movie("b", 20),
-                new Movie("c", 30));
+                new Movie("c", 30),
+                new Movie("d", 35),
+                new Movie("e", 15));
 
-        movies.stream()
+        Map<String, Movie> map = movies.stream()
                 .filter(movie -> movie.getNumberOfLikes() > 10)
-                .forEach(movie -> System.out.println(movie.getTitle()));
+                .collect(Collectors.toMap(m -> m.getTitle(), m -> m));
+
+        System.out.println(map);
+
     }
 }
