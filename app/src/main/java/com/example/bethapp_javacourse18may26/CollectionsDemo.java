@@ -17,12 +17,7 @@ public class CollectionsDemo {
                 new Movie("c", 30));
 
         movies.stream()
-                .map(movie -> movie.getTitle())
-                .forEach(title -> System.out.println(title));
+                .filter(movie -> movie.getNumberOfLikes() > 10)
+                .forEach(movie -> System.out.println(movie.getTitle()));
     }
 }
-// Functional interface: is an interface with only one abstract method
-// 1. Consumers: (obj) -> void
-// 2. Suppliers: () -> obj
-// 3. Funtions: map(a, b) -> c
-// 4. Predicates: test() -> boolean
