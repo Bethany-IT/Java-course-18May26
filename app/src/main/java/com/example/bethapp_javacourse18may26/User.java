@@ -17,4 +17,8 @@ public class User {
         return email;
     }
 
+    public String toString(){
+        return  ""
+    }
+
 }
