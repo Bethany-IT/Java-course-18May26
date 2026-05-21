@@ -1,9 +1,6 @@
 package com.example.bethapp_javacourse18may26;
 
-import java.util.HashMap;
-import java.util.List;
-import java.util.Map;
-
+import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.HashMap;
 import java.util.List;
@@ -12,25 +9,16 @@ import java.util.stream.Stream;
 
 public class CollectionsDemo {
     public static void show() {
-// water tank ---> collection
-// pipe ----> stream
-// stream workflow:
-// 1: process data (Intermediate operations)
-// 2: end the stream (Terminal operations)
 
-// 1: From a collection
-// List<Integer> numbers = List.of(1, 2, 3);
-// numbers.stream()
-// .forEach(number -> System.out.println(number));
+// when we need to transform data we can use the map method
+        List<Movie> movies = List.of(
+                new Movie("a", 10),
+                new Movie("b", 20),
+                new Movie("c", 30));
 
-// 2: From an array
-// int[] numbers = { 1, 2, 3 };
-// Arrays.stream(numbers)
-// .forEach(number -> System.out.println(number));
-
-// 3: From an orbitary number of objects
-        Stream.of(1, 2, 3)
-                .forEach(number -> System.out.println(number));
+        movies.stream()
+                .map(movie -> movie.getTitle())
+                .forEach(title -> System.out.println(title));
     }
 }
 // Functional interface: is an interface with only one abstract method
