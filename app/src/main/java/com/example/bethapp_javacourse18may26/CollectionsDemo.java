@@ -1,12 +1,8 @@
 package com.example.bethapp_javacourse18may26;
 
-import java.util.ArrayList;
-import java.util.Arrays;
-import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 import java.util.stream.Collectors;
-import java.util.stream.Stream;
 
 public class CollectionsDemo {
     public static void show() {
@@ -21,7 +17,7 @@ public class CollectionsDemo {
 
         Map<String, Movie> map = movies.stream()
                 .filter(movie -> movie.getNumberOfLikes() > 10)
-                .collect(Collectors.toMap(m -> m.getTitle(), m -> m));
+                .collect(Collectors.toMap(Movie::getTitle, m -> m));
 
         System.out.println(map);
 
